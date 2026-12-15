@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费牛牛久久_免费游玩攻略_牛牛玩法解析</title>
+<meta name="description" content="永久免费牛牛久久为玩家提供免费牛牛游戏玩法解析、经典牌型技巧与稳定入口说明，内容真实可信，帮助新手快速了解牛牛久久这款经典扑克玩法。">
+<meta name="keywords" content="永久免费牛牛久久,牛牛玩法,免费牛牛,牛牛久久攻略,扑克牌型">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c0392b;
+  --brand-dark:#8e2318;
+  --brand-light:#fbe9e7;
+  --gold:#d4a017;
+  --ink:#1f2430;
+  --ink-2:#4a5160;
+  --line:#e4e7ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,36,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.btn{
+  display:inline-block;padding:.62rem 1.35rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:0;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(192,57,43,.28)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-light);box-shadow:none}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo span.k{color:var(--brand)}
+.main-nav ul{display:flex;gap:1.5rem;align-items:center}
+.main-nav a{font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.25rem 0;position:relative;transition:color .18s}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);
+  transition:width .22s ease;border-radius:2px;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand)}
+.main-nav a:hover::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:11px;width:20px;height:2px;background:var(--ink);border-radius:2px;
+  transition:.25s ease;
+}
+.nav-toggle span:nth-child(1){top:13px}
+.nav-toggle span:nth-child(2){top:19px}
+.nav-toggle span:nth-child(3){top:25px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#2a1c1a 0%,#7a2019 55%,#c0392b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(212,160,23,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.32;letter-spacing:.5px;margin-bottom:.9rem}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.86);max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-actions .btn{background:var(--gold);color:#2a1c1a}
+.hero-actions .btn:hover{background:#e9b93a}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:var(--gold)}
+.hero-stats dd{font-size:.82rem;color:rgba(255,255,255,.72)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* generic section */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2);font-size:.97rem}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,36,48,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c4be}
+.card h3{font-size:1.05rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem}
+.card h3 .dot{width:9px;height:9px;border-radius:3px;background:var(--brand);flex:none}
+.card p{color:var(--ink-2);font-size:.92rem}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.chip{font-size:.75rem;padding:.18rem .6rem;border-radius:999px;background:#eef1f8;color:var(--ink-2)}
+.chip.hot{background:var(--brand-light);color:var(--brand-dark)}
+
+/* 玩法 table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px}
+caption{text-align:left;padding:1rem 1.2rem .2rem;font-weight:700;color:var(--ink)}
+th,td{padding:.85rem 1.2rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:#fbfbfd;color:var(--ink);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--brand-light)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-btn:active{transform:scale(.97)}
+.search-box{position:relative;margin-left:auto;min-width:220px;flex:0 1 260px}
+.search-box input{
+  width:100%;padding:.52rem .9rem;border-radius:999px;border:1.5px solid var(--line);
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(192,57,43,.12)}
+.filter-result{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* play method cards */
+.method-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.method-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.method-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.method-card .thumb{position:relative}
+.method-card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.method-card .thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(192,57,43,.93);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;
+}
+.method-card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.method-card h3{font-size:1.02rem;margin-bottom:.45rem}
+.method-card p{font-size:.88rem;color:var(--ink-2);flex:1}
+.method-card .meta{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;font-size:.8rem;color:var(--ink-2)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:0;background:#f2f4f9;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .72rem;font-size:.8rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.like-btn:hover{background:var(--brand-light);color:var(--brand)}
+.like-btn.liked{background:var(--brand);color:#fff}
+.like-btn.liked:hover{background:var(--brand-dark);color:#fff}
+.save-btn{
+  margin-left:auto;border:0;background:none;font-size:1rem;cursor:pointer;color:#b7bcc9;transition:.18s;
+}
+.save-btn:hover{color:var(--gold);transform:scale(1.12)}
+.save-btn.saved{color:var(--gold)}
+.fav-count{font-size:.78rem;color:var(--brand);font-weight:700;margin-left:auto}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;transition:background .18s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{transition:transform .25s ease;color:var(--brand);font-weight:700;font-size:1.1rem}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2)}
+
+/* tips list */
+.tip-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.tip{background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:1rem 1.2rem;box-shadow:0 2px 10px rgba(31,36,48,.04)}
+.tip h3{font-size:.98rem;margin-bottom:.35rem}
+.tip p{font-size:.88rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,#1f2430,#3a2b29 60%,#7a2019);color:#fff;border-radius:20px;padding:2.6rem;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(212,160,23,.22),transparent 50%)}
+.cta-band h2{position:relative;font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.7rem}
+.cta-band p{position:relative;color:rgba(255,255,255,.82);max-width:40rem;margin:0 auto 1.5rem;font-size:.96rem}
+.cta-band .btn{position:relative;background:var(--gold);color:#221a18}
+.cta-band .btn:hover{background:#ecc14a}
+
+/* footer */
+.site-footer{background:#161a22;color:#a9b1c2;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p,.site-footer a{font-size:.87rem;color:#a9b1c2;line-height:2}
+.site-footer a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.09);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:70;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s ease;box-shadow:0 8px 20px rgba(192,57,43,.35);
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:#1f2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.25s ease;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:2rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(31,36,48,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1.2rem 1rem}
+  .main-nav li{width:100%}
+  .main-nav a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}
+  .main-nav li:last-child a{border-bottom:0}
+  .grid-3,.grid-2,.tip-list{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .search-box{margin-left:0;flex:1 1 100%}
+  section{padding:2.6rem 0}
+  .cta-band{padding:1.9rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>永久免费牛牛久久</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">玩法概览</a></li>
+        <li><a href="#rules">牌型规则</a></li>
+        <li><a href="#methods">策略解析</a></li>
+        <li><a href="#tips">实战提示</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">永久免费牛牛久久：把<em>免费牛牛</em>的乐趣讲得明明白白</h1>
+        <p class="lead">永久免费牛牛久久是一款经典扑克牌型的玩法百科。这里系统整理牛牛久久的基础规则、牌型大小、计分方式与思路分析，帮助每一位玩家用清晰的方式看懂牌局，享受纯粹的策略乐趣。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rules">查看牌型规则</a>
+          <a class="btn ghost" href="#methods">进入策略解析</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>6</dt><dd>核心牌型层级</dd></div>
+          <div><dt>4</dt><dd>经典玩法变体</dd></div>
+          <div><dt>5</dt><dd>分钟新手入门</dd></div>
+        </dl>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="永久免费牛牛久久玩法百科的桌面氛围配图，暖色灯光下的扑克牌桌" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">玩法概览</span>
+        <h2 id="introTitle">永久免费牛牛久久究竟是一款什么样的牌类玩法</h2>
+        <p>很多人第一次听到“永久免费牛牛久久”，会以为只是又一个扑克小游戏。实际上它是一套围绕五张牌比较大小展开的经典玩法体系，节奏快、计算清晰、上手门槛低，适合用来练习观察力和概率思维。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3><span class="dot"></span>五张牌定胜负</h3>
+          <p>每位参与者手持五张牌，核心任务是判断其中三张能否凑成十的倍数。这个判断过程非常直接，新手通常看一眼就能明白判断标准，不需要复杂的记忆。</p>
+          <div class="chip-row"><span class="chip hot">基础规则</span><span class="chip">快速上手</span></div>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>牌型层级清晰</h3>
+          <p>从无牛、有牛、牛牛到五小牛，牌型由弱到强依次排列。永久免费牛牛久久的乐趣，就在于对牌型层级的准确判断和冷静取舍。</p>
+          <div class="chip-row"><span class="chip hot">牌型大小</span><span class="chip">计分依据</span></div>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>节奏明快</h3>
+          <p>一局结算迅速，思考时间短，适合碎片时间放松。牛牛玩法之所以流传广，正是因为它把扑克玩法最核心的比大小逻辑压缩到了极简的框架里。</p>
+          <div class="chip-row"><span class="chip hot">快节奏</span><span class="chip">随时开局</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" aria-labelledby="rulesTitle" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">牌型规则</span>
+        <h2 id="rulesTitle">牛牛久久牌型对照表：从无牛到五小牛的完整层级</h2>
+        <p>理解牌型大小是看懂免费牛牛的起点。下面的对照表按牌型从弱到强排列，每一条都对应固定的判断标准与常见倍数，方便对照记忆。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>永久免费牛牛久久常见牌型与判断说明</caption>
+          <thead>
+            <tr>
+              <th scope="col">牌型</th>
+              <th scope="col">判断标准</th>
+              <th scope="col">强度顺序</th>
+              <th scope="col">说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>无牛</td><td>五张牌中找不到三张之和为十的倍数</td><td>最低</td><td>无牛不代表必输，还需比点数</td></tr>
+            <tr><td>牛一至牛六</td><td>三张凑十后，剩余两张之和的个位数</td><td>逐级递增</td><td>个位数为几即牛几</td></tr>
+            <tr><td>牛七、牛八、牛九</td><td>同上，余数较大</td><td>中高强度</td><td>实战中出现频率较高</td></tr>
+            <tr><td>牛牛</td><td>剩余两张之和个位数为零</td><td>高</td><td>常见结算倍数明显提升</td></tr>
+            <tr><td>炸弹</td><td>五张牌点数相同</td><td>很高</td><td>出现概率低，属于稀有好牌</td></tr>
+            <tr><td>五小牛</td><td>五张牌点数均小于五且总和不超过十</td><td>最高</td><td>传说中的顶级牌型</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.92rem">在永久免费牛牛久久的规则体系中，花牌统一按十点计算，A按一点计算。正是这套简洁的点数换算，让牛牛玩法的判断标准保持了高度的一致性，也让它成为最容易被新手接受的扑克玩法之一。</p>
+    </div>
+  </section>
+
+  <!-- METHODS with filter & search -->
+  <section id="methods" aria-labelledby="methodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">策略解析</span>
+        <h2 id="methodsTitle">免费牛牛思路解析：六条被反复验证的观察角度</h2>
+        <p>永久免费牛牛久久的内容板块按主题分类整理。你可以用下面的标签筛选感兴趣的思路，或者在搜索框中输入关键词，即时看到对应的分析条目，结果会随输入实时变化。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="策略思路筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="position" aria-pressed="false">牌型判断</button>
+        <button class="filter-btn" data-filter="mind" aria-pressed="false">心态管理</button>
+        <button class="filter-btn" data-filter="score" aria-pressed="false">计分理解</button>
+        <button class="filter-btn" data-filter="rhythm" aria-pressed="false">节奏控制</button>
+        <div class="search-box">
+          <label for="methodSearch" style="position:absolute;left:-9999px">搜索策略思路</label>
+          <input id="methodSearch" type="search" placeholder="搜索：牛牛、计分、节奏…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">当前显示 6 条思路解析</p>
+
+      <div class="method-grid" id="methodGrid">
+
+        <article class="method-card" data-cat="position" data-text="牌型 组合 优先级 判断 牛牛 三张 凑十">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="桌面上的扑克牌特写，用于展示牛牛牌型组合判断" loading="lazy">
+            <span class="tag">牌型判断</span>
+          </div>
+          <div class="body">
+            <h3>先找三张，再看余牌</h3>
+            <p>处理五张牌时，别急着看总和。先把能凑成十的倍数的三张挑出来，剩下的两张才决定最终牌型。这个顺序能显著减少判断时间，也降低了出错率。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="method-card" data-cat="position" data-text="花牌 十点 A 一点 换算 点数 组合">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="绿色牌桌上摆放的扑克牌，对应牛牛点数换算内容" loading="lazy">
+            <span class="tag">牌型判断</span>
+          </div>
+          <div class="body">
+            <h3>点数换算要形成肌肉记忆</h3>
+            <p>花牌算十点、A算一点，这两条一旦形成直觉反应，看牌速度会提升一个档次。永久免费牛牛久久的入门练习，本质上就是让换算变成下意识动作。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="method-card" data-cat="score" data-text="计分 倍数 结算 规则 理解 牛牛 牛九">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518183214770-9cffbec72538?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="带手写笔记的桌面场景，对应牛牛计分倍数理解" loading="lazy">
+            <span class="tag">计分理解</span>
+          </div>
+          <div class="body">
+            <h3>倍数不是运气，是概率</h3>
+            <p>牛牛、炸弹、五小牛对应更高倍数，本质是因为它们的出现概率更低。理解这个关系之后，你不会因为一次没拿到牛牛而焦躁，也不会低估长期稳定的判断能力。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">184</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="method-card" data-cat="mind" data-text="心态 情绪 稳定 冷静 不追 决策 节奏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="安静的书桌与杯子，呈现牛牛玩法中心态管理主题" loading="lazy">
+            <span class="tag">心态管理</span>
+          </div>
+          <div class="body">
+            <h3>连续无牛时先停一停</h3>
+            <p>牌局中最容易出错的时候，往往不是牌差，而是情绪起伏时。连续几局结果不理想，适当放慢节奏，比强行翻盘更容易保持清晰的判断力。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">151</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="method-card" data-cat="rhythm" data-text="节奏 速度 时间 控制 快节奏 慢下来 观察">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="笔记本电脑与桌面场景，对应牛牛玩法的节奏控制" loading="lazy">
+            <span class="tag">节奏控制</span>
+          </div>
+          <div class="body">
+            <h3>把节奏交给自己而不是牌面</h3>
+            <p>牛牛玩法节奏快，但这不代表要跟着牌面情绪走。给自己一个固定的思考流程：看牌、找三张、定牌型、再决定。流程稳定，节奏自然稳定。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">117</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="method-card" data-cat="mind" data-text="复盘 记录 学习 新手 提高 总结 经验">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="团队讨论桌面的俯拍照片，对应牛牛玩法复盘学习内容" loading="lazy">
+            <span class="tag">心态管理</span>
+          </div>
+          <div class="body">
+            <h3>复盘比连胜更有价值</h3>
+            <p>把印象深刻的几局重新梳理解释一遍，看看当时的判断是否准确，比单纯追求赢下来的结果更能积累经验。永久免费牛牛久久强调的正是这种以理解为主的参与方式。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">139</span></button>
+              <button class="save-btn" aria-label="收藏这条思路" data-save>☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的思路，试试“牛牛”“计分”“节奏”等关键词。</div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips" aria-labelledby="tipsTitle" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">实战提示</span>
+        <h2 id="tipsTitle">新手也能用得上的四条免费牛牛实战提示</h2>
+        <p>这些提示来自长期对牛牛久久牌局的观察总结，重点在于把玩法理解透彻，而不是追求短期结果。每一条都尽量简短，方便随时回看。</p>
+      </div>
+      <div class="tip-list">
+        <article class="tip">
+          <h3>提示一：先拆分，再合并</h3>
+          <p>把五张牌拆成“三张 + 两张”两组分别判断，比整体心算更稳。三张负责凑十，两张负责定牛几，分工明确后出错概率会明显下降。</p>
+        </article>
+        <article class="tip">
+          <h3>提示二：记住概率分布</h3>
+          <p>牛牛与高倍牌型本身出现的频率就低，偶尔拿不到属于正常情况。把注意力放在判断准确率上，长期体验会比纠结单局结果舒服得多。</p>
+        </article>
+        <article class="tip">
+          <h3>提示三：控制单局投入</h3>
+          <p>任何玩法都建议设定自己的参与边界。免费牛牛久久的正确定位是休闲与理解规则，把它当作纯粹的娱乐方式，体验才更纯粹。</p>
+        </article>
+        <article class="tip">
+          <h3>提示四：记录疑问再查证</h3>
+          <p>遇到看不明白的牌型，先把牌面点位记下来，再回到规则表对照。一次查证往往能解决一类疑问，比模糊记忆更可靠。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2 id="faqTitle">关于永久免费牛牛久久的六个常见问题</h2>
+        <p>以下问题按被问到的频率整理，点击问题即可展开答案。如果仍有疑惑，可以先通读上面的规则与思路板块再回来查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">牛牛久久和普通牛牛有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心牌型体系一致，区别主要体现在节奏、结算倍数的细致设定以及入场方式上。牛牛久久更强调快节奏与简洁判断，适合短时间内完成多局体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">无牛就一定输吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。无牛是牌型强度最低的层级，但最终结果仍要与其他参与者比较，如果双方都是无牛，还要继续比点数大小来决定高低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五小牛为什么被称为顶级牌型？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为它要求五张牌的点数都小于五，同时总和不超过十，组合条件非常苛刻，出现概率极低。稀缺性直接决定了它在牌型层级中的位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花牌到底算几点？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>J、Q、K 统一按十点计算，A 按一点计算，其余牌按牌面数字计算。掌握这一条换算规则，后续所有牌型判断都会顺畅很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手多久能看懂全部牌型？<span class="icon" aria-expanded="true">+</span></button>
+          <div class="faq-a"><p>大多数人在掌握点数换算后，三到五局就能理解无牛到牛牛的判断流程。高倍牌型需要一定次数的观察积累，但理解标准本身并不困难。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这款玩法适合什么场景参与？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>更适合当作轻松休闲的桌游式体验，比如朋友聚会时了解规则、休闲时段放松思维。把位置摆正，玩法本身的乐趣才会被完整感受到。</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.6rem">
+        <h2>把规则看懂，再去享受牌局</h2>
+        <p>永久免费牛牛久久希望用清晰、克制的方式介绍免费牛牛玩法。规则表、策略思路与常见疑问都已在页面上公开呈现，随时可以翻阅。</p>
+        <button class="btn" id="copyLink" type="button">复制本页链接分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>永久免费牛牛久久</h3>
+        <p>面向新手与进阶玩家的牛牛久久玩法百科，专注规则讲清、牌型讲透、思路讲明。合理娱乐，理性参与。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">玩法概览</a></li>
+          <li><a href="#rules">牌型规则</a></li>
+          <li><a href="#methods">策略解析</a></li>
+          <li><a href="#tips">实战提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门词条</h3>
+        <ul>
+          <li><a href="#rules">牛牛牌型对照</a></li>
+          <li><a href="#rules">五小牛判断标准</a></li>
+          <li><a href="#methods">牛牛计分倍数</a></li>
+          <li><a href="#faq">免费牛牛常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p>本页内容为规则与玩法科普，仅供学习参考。请合理安排时间，保持健康娱乐心态。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 永久免费牛牛久久 · 牛牛久久玩法百科</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"永久免费牛牛久久",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"永久免费牛牛久久提供免费牛牛游戏玩法解析、牌型规则与策略思路，帮助玩家清晰理解牛牛久久这款经典扑克玩法。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"永久免费牛牛久久",
+    "description":"牛牛久久玩法百科与规则科普站点"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"牛牛久久扑克玩法",
+    "description":"以五张牌比大小为核心的经典扑克玩法规则与策略解析"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-label', saved ? '取消收藏这条思路' : '收藏这条思路');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.method-card'));
+  var searchInput = document.getElementById('methodSearch');
+  var filterResult = document.getElementById('filterResult');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterResult.textContent = '当前显示 ' + visible + ' 条思路解析';
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
