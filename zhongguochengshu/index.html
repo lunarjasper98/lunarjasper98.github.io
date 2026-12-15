@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国成熟毛茸茸国语_毛茸茸文化社区_国语原创内容平台</title>
+<meta name="description" content="中国成熟毛茸茸国语，专注毛茸茸文化的中文原创内容社区，汇集创作者访谈、软萌生活方式、治愈系图文与线下活动资讯，让成熟的中国毛茸茸国语表达被更多人看见。">
+<meta name="keywords" content="中国成熟毛茸茸国语,毛茸茸文化,国语原创,治愈系生活">
+<meta name="author" content="绒毛社">
+<meta property="og:title" content="中国成熟毛茸茸国语_毛茸茸文化社区_国语原创内容平台">
+<meta property="og:description" content="中国成熟毛茸茸国语，专注毛茸茸文化的中文原创内容社区，汇集创作者访谈、软萌生活方式与线下活动资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.rongmaoshe.cn/">
+<style>
+:root{
+  --primary:#5b4b8a;
+  --primary-dark:#3f3463;
+  --primary-soft:#8a78bd;
+  --accent:#e08d6d;
+  --accent-soft:#f4d9cc;
+  --ink:#2c2740;
+  --ink-soft:#57516b;
+  --line:#e3dfee;
+  --bg:#f7f5fc;
+  --bg-alt:#efecf8;
+  --card:#ffffff;
+  --ok:#3f8f6f;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(63,52,99,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;color:var(--ink);font-weight:700}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6em}
+h3{font-size:clamp(1.1rem,2vw,1.28rem)}
+p{color:var(--ink-soft)}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;scroll-margin-top:76px}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--primary);background:var(--bg-alt);padding:.3rem .8rem;border-radius:999px;margin-bottom:.7rem;font-weight:600}
+.lead{color:var(--ink-soft);font-size:1.02rem}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--primary-dark);letter-spacing:.02em}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--primary-soft) 19% 55%,var(--primary) 56%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+  flex:none;
+}
+.nav-links{display:flex;align-items:center;gap:1.35rem}
+.nav-links a{font-size:.94rem;font-weight:500;color:var(--ink-soft);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--primary);color:#fff!important;padding:.5rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;border:none;cursor:pointer;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+
+/* Hero */
+.hero{
+  padding:clamp(2.4rem,7vw,5rem) 0 clamp(2.4rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 380px at 88% -10%,var(--accent-soft),transparent 70%),
+    radial-gradient(700px 340px at -8% 0%,#dcd4f2,transparent 62%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--accent-soft);z-index:-1;border-radius:4px}
+.hero p{font-size:1.04rem;max-width:34em;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow);color:#fff}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary-soft);transform:translateY(-2px);color:var(--primary-dark)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:var(--primary-dark);display:block;line-height:1.2}
+.hero-stats .lab{font-size:.84rem;color:var(--ink-soft)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art .badge{
+  position:absolute;bottom:-14px;left:-10px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+}
+.hero-art .badge strong{color:var(--primary);font-size:.95rem;display:block}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--primary-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.55rem}
+.tag{display:inline-block;align-self:flex-start;font-size:.75rem;font-weight:600;color:var(--primary);background:var(--bg-alt);padding:.2rem .65rem;border-radius:999px}
+.card p{font-size:.93rem}
+.card .meta{font-size:.8rem;color:#8c86a0;margin-top:auto;padding-top:.4rem}
+
+/* Voices */
+.voices{background:var(--bg-alt)}
+.voice-card{background:var(--card);border-radius:var(--radius);padding:1.4rem 1.35rem;border:1px solid var(--line);display:flex;flex-direction:column;gap:.7rem;transition:transform .25s,box-shadow .25s}
+.voice-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.voice-top{display:flex;align-items:center;gap:.75rem}
+.avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--accent-soft)}
+.voice-top .who{font-weight:700;font-size:.96rem;color:var(--ink)}
+.voice-top .role{font-size:.8rem;color:var(--ink-soft)}
+.voice-card blockquote{font-size:.94rem;color:var(--ink-soft);border-left:3px solid var(--accent-soft);padding-left:.8rem}
+.like-row{display:flex;gap:.6rem;align-items:center;margin-top:.3rem}
+.pill-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s}
+.pill-btn:hover{border-color:var(--primary-soft);color:var(--primary)}
+.pill-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a4522f}
+.pill-btn.saved{background:#e2f1ea;border-color:#9ecdb8;color:var(--ok)}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1;min-width:220px}
+.search-box input{
+  width:100%;padding:.62rem 1rem .62rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary-soft);outline:none;box-shadow:0 0 0 3px rgba(138,120,189,.18)}
+.search-box::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--primary);font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.32rem .85rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--primary-soft);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* Strip */
+.strip{
+  background:linear-gradient(120deg,var(--primary),#7a63ad 60%,var(--primary-soft));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.strip h2{color:#fff}
+.strip p{color:rgba(255,255,255,.88)}
+.strip .btn-ghost{background:#fff;color:var(--primary-dark);border-color:#fff}
+
+/* Timeline / events */
+.events{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{display:grid;gap:1rem}
+.event{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  padding:1rem 1.2rem;border:1px solid var(--line);border-radius:14px;background:var(--bg);
+  transition:border-color .2s,transform .2s;
+}
+.event:hover{border-color:var(--primary-soft);transform:translateX(3px)}
+.event time{font-weight:800;color:var(--primary);font-size:.9rem;line-height:1.3}
+.event time span{display:block;font-weight:500;color:var(--ink-soft);font-size:.78rem}
+.event h3{font-size:1rem;margin-bottom:.15rem}
+.event p{font-size:.86rem}
+.event .loc{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:880px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .ico{transition:transform .25s;color:var(--primary);font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem}
+
+/* Footer */
+footer.site-footer{background:var(--primary-dark);color:#e6e2f2;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer p,footer li,footer a{color:#c8c1de;font-size:.88rem}
+footer a:hover{color:#fff}
+footer ul li{margin-bottom:.45rem}
+.copy-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;font-size:.8rem;color:#a79fc4}
+.share-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.share-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.78rem;cursor:pointer;transition:.2s}
+.share-btn:hover{background:rgba(255,255,255,.22)}
+
+/* Toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(44,39,64,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-overlay.show{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.9rem;margin-bottom:1rem}
+.modal ul{margin-bottom:1rem}
+.modal li{font-size:.88rem;color:var(--ink-soft);margin-bottom:.4rem;padding-left:1rem;position:relative}
+.modal li::before{content:"·";position:absolute;left:0;color:var(--accent);font-weight:900}
+.modal .btn{width:100%;justify-content:center}
+
+/* Top button */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-dark)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 5%;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 5% 1rem}
+  .nav-links a{padding:.7rem 0;border-bottom:1px solid var(--bg-alt)}
+  .nav-links .nav-cta{text-align:center;margin-top:.8rem;border-bottom:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .event{grid-template-columns:1fr;gap:.4rem}
+  .event .loc{white-space:normal}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="中国成熟毛茸茸国语 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>中国成熟毛茸茸国语</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#stories">原创内容</a>
+      <a href="#voices">创作者说</a>
+      <a href="#events">活动日程</a>
+      <a href="#faq">常见问题</a>
+      <button class="nav-cta" id="joinBtn">加入社区</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--primary);background:var(--bg-alt);padding:.3rem .8rem;border-radius:999px;font-weight:600;margin-bottom:.9rem">国语原创 · 毛茸茸文化</span>
+        <h1 id="heroTitle">中国成熟毛茸茸国语，让柔软的<em>中文表达</em>被认真对待</h1>
+        <p>我们是一个面向成年爱好者的原创内容社区，用成熟、克制、有温度的中文书写毛茸茸文化。这里没有浮夸的口号，只有创作者的长文、访谈、生活记录与线下相聚。中国成熟毛茸茸国语，正在成为一套可以长期阅读与交流的公共语言。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读本期专题</a>
+          <a class="btn btn-ghost" href="#voices">听创作者说</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">1,860+</span><span class="lab">篇国语原创长文</span></div>
+          <div><span class="num">37</span><span class="lab">个城市线下小组</span></div>
+          <div><span class="num">12万</span><span class="lab">位注册读者</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1611601322175-ef8ec8c85f01?auto=format&fit=crop&w=900&q=70" alt="毛茸茸质感的中性色织物特写，呼应中国成熟毛茸茸国语的柔和视觉风格" loading="lazy" width="900" height="675">
+        <div class="badge"><strong>第 24 期</strong>国语专题 · 每月更新</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一个把毛茸茸文化写进中文语境的长期项目</h2>
+        <p class="lead">中国成熟毛茸茸国语并不是一个临时话题，而是一项持续了七年的编辑计划。我们相信，当爱好者用母语认真讲述自己的爱好，文化才会真正落地。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="安静的书桌与笔记本，象征中国成熟毛茸茸国语的编辑与写作日常" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">编辑理念</span>
+            <h3>成熟表达，而非猎奇</h3>
+            <p>我们要求每篇稿件都能回答三个问题：它讲述了什么真实体验？它如何被中文准确表达？它能为读者留下什么？中国成熟毛茸茸国语的标准，是让不了解的人也能读完并理解。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="社区成员围坐交流的场景，对应中国成熟毛茸茸国语线下小组活动" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">社区规则</span>
+            <h3>友善、可署名、可讨论</h3>
+            <p>社区面向成年人开放，坚持实名投稿与编辑回信制度。所有关于中国成熟毛茸茸国语的讨论都允许不同意见，但禁止人身攻击与未经同意的素材搬运。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="摊开的稿纸与笔，代表中国成熟毛茸茸国语投稿与编辑流程" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">内容标准</span>
+            <h3>一篇稿件，三审三校</h3>
+            <p>从选题到发布，平均经过 11 天编辑流程。我们在意语法、在意意象、也在意读者体验——这正是中国成熟毛茸茸国语与其他内容最不同的地方。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:var(--bg-alt)" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">原创内容</span>
+        <h2 id="storiesTitle">本期国语专题：柔软生活的六个切面</h2>
+        <p class="lead">用关键词或标签筛选，快速找到与你当下状态相关的中国成熟毛茸茸国语文章。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="storySearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索文章</label>
+          <input id="storySearch" type="search" placeholder="搜索标题、城市或标签…" autocomplete="off">
+        </div>
+        <div class="chips" id="tagChips" role="group" aria-label="按标签筛选文章">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="访谈">访谈</button>
+          <button class="chip" data-tag="生活">生活</button>
+          <button class="chip" data-tag="创作">创作</button>
+          <button class="chip" data-tag="城市">城市</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card" data-tags="访谈 创作" data-text="把毛茸茸翻译成中文的七年 林阔 编辑">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="作者伏案写作的手部特写，记录中国成熟毛茸茸国语的长文创作过程" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">访谈</span>
+            <h3>把毛茸茸翻译成中文的七年</h3>
+            <p>译者林阔用七年时间整理术语表，他坚持中国成熟毛茸茸国语应保留原词的节奏感，而不是逐字硬译。这篇访谈聊了术语、边界与读者反馈。</p>
+            <span class="meta">2026 年 11 月 · 阅读约 14 分钟</span>
+          </div>
+        </article>
+        <article class="card" data-tags="生活" data-text="一个人的周末柔软清单 苏州 生活">
+          <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=700&q=70" alt="温暖室内一角与柔软织物，呈现中国成熟毛茸茸国语倡导的独处生活方式" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>一个人的周末柔软清单</h3>
+            <p>从苏州的一间出租屋出发，作者记录了六件让自己放松的小事。她把中国成熟毛茸茸国语理解为一种对日常的耐心，而不是消费清单。</p>
+            <span class="meta">2026 年 11 月 · 阅读约 9 分钟</span>
+          </div>
+        </article>
+        <article class="card" data-tags="创作 城市" data-text="小剧场里的第一场分享会 成都 活动">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=700&q=70" alt="小型分享会现场座位与灯光，中国成熟毛茸茸国语成都线下活动记录" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>小剧场里的第一场分享会</h3>
+            <p>成都小组用 40 个座位办了一场两小时的朗读会，现场没有商业摊位。中国成熟毛茸茸国语在这里第一次以声音的形式被听见。</p>
+            <span class="meta">2026 年 10 月 · 阅读约 7 分钟</span>
+          </div>
+        </article>
+        <article class="card" data-tags="生活 创作" data-text="为什么我们坚持长文 编辑 写作">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="厚厚的手写笔记本与钢笔，代表中国成熟毛茸茸国语坚持的长文写作" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">创作</span>
+            <h3>为什么我们坚持长文</h3>
+            <p>短内容带来流量，长文留下结构。编辑部的这篇说明解释了中国成熟毛茸茸国语为何设置 1500 字的最低投稿门槛，以及它如何改变读者。</p>
+            <span class="meta">2026 年 10 月 · 阅读约 11 分钟</span>
+          </div>
+        </article>
+        <article class="card" data-tags="访谈 城市" data-text="从广州到哈尔滨的通信小组 通信">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=700&q=70" alt="书信与邮票摆放整齐，展示中国成熟毛茸茸国语跨城市通信小组的素材" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">访谈</span>
+            <h3>从广州到哈尔滨的通信小组</h3>
+            <p>12 位成员每月手写一封信，讨论各自的近况。中国成熟毛茸茸国语在他们的通信中变成了真实的人际连接，而非线上标签。</p>
+            <span class="meta">2026 年 9 月 · 阅读约 12 分钟</span>
+          </div>
+        </article>
+        <article class="card" data-tags="生活" data-text="安静的收藏者 收藏 器物">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=700&q=70" alt="木质桌面上整齐摆放的小收藏品，中国成熟毛茸茸国语读者生活记录" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>安静的收藏者</h3>
+            <p>收藏不一定昂贵。作者讲述自己十年来如何整理、修复与记录这些物件，也谈到中国成熟毛茸茸国语带来的同好交流与相互尊重。</p>
+            <span class="meta">2026 年 9 月 · 阅读约 8 分钟</span>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文章，试试其他关键词或标签。</p>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle" class="voices reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作者说</span>
+        <h2 id="voicesTitle">他们如何理解中国成熟毛茸茸国语</h2>
+        <p class="lead">点赞会即时记录在这个页面上，收藏则会同步按钮状态，方便你稍后回来继续阅读。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="voice-card">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="创作者周然的头像，中国成熟毛茸茸国语专栏作者" loading="lazy" width="120" height="120">
+            <div><div class="who">周然</div><div class="role">专栏作者 · 上海</div></div>
+          </div>
+          <blockquote>“我写作时最在意的，是让一个完全不了解的人也能心平气和地读完。中国成熟毛茸茸国语首先得有可读性。”</blockquote>
+          <div class="like-row">
+            <button class="pill-btn like-btn" data-count="128" aria-pressed="false">♥ 喜欢 <span>128</span></button>
+            <button class="pill-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice-card">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="编辑陆亦的头像，负责中国成熟毛茸茸国语稿件审校" loading="lazy" width="120" height="120">
+            <div><div class="who">陆亦</div><div class="role">内容编辑 · 成都</div></div>
+          </div>
+          <blockquote>“我们拒绝了很多试图用猎奇视角包装的稿件。中国成熟毛茸茸国语的底线，是把人当成完整的人来写。”</blockquote>
+          <div class="like-row">
+            <button class="pill-btn like-btn" data-count="96" aria-pressed="false">♥ 喜欢 <span>96</span></button>
+            <button class="pill-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice-card">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="读者席安的头像，长期参与中国成熟毛茸茸国语读书会" loading="lazy" width="120" height="120">
+            <div><div class="who">席安</div><div class="role">读者 · 广州</div></div>
+          </div>
+          <blockquote>“我在这里读到过写得最好的睡眠日记。中国成熟毛茸茸国语给了我一种很少见的、被温柔对待的阅读体验。”</blockquote>
+          <div class="like-row">
+            <button class="pill-btn like-btn" data-count="203" aria-pressed="false">♥ 喜欢 <span>203</span></button>
+            <button class="pill-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <h2 id="quoteTitle">把爱好写成长文，是一种成熟</h2>
+          <p>中国成熟毛茸茸国语每月开放 20 个投稿名额。我们提供编辑反馈、术语支持与排版协助，稿费按字数结算。你只需要带一个真实的故事来。</p>
+        </div>
+        <div style="justify-self:start">
+          <button class="btn btn-ghost" id="submitBtn">查看投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="events reveal" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">活动日程</span>
+        <h2 id="eventsTitle">接下来三个月，中国成熟毛茸茸国语在哪里</h2>
+        <p class="lead">线下活动均为小型、报名制，注重交流质量而非规模。</p>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <time datetime="2026-12-13">12 月 13 日<span>周六 14:00</span></time>
+          <div>
+            <h3>冬季长文朗读会 · 第 8 期</h3>
+            <p>六位作者朗读本年度最受欢迎的中国成熟毛茸茸国语作品，附编辑现场答疑。</p>
+          </div>
+          <div class="loc">北京 · 敬书房</div>
+        </div>
+        <div class="event">
+          <time datetime="2026-12-27">12 月 27 日<span>周日 10:30</span></time>
+          <div>
+            <h3>术语工作坊：如何准确翻译</h3>
+            <p>面向译者的半天工作坊，围绕中国成熟毛茸茸国语术语表进行分组讨论与修订。</p>
+          </div>
+          <div class="loc">线上 · 限额 40 人</div>
+        </div>
+        <div class="event">
+          <time datetime="2027-01-17">2027 年 1 月 17 日<span>周日 13:30</span></time>
+          <div>
+            <h3>城市通信计划 · 开箱分享</h3>
+            <p>广州与哈尔滨通信小组首次见面，展示三个月往来的信件与手作小物。</p>
+          </div>
+          <div class="loc">广州 · 木棉空间</div>
+        </div>
+        <div class="event">
+          <time datetime="2027-02-07">2027 年 2 月 7 日<span>周六 15:00</span></time>
+          <div>
+            <h3>年度编辑开放日</h3>
+            <p>编辑部公开年度选题方向，现场接收中国成熟毛茸茸国语投稿提案并给出初步反馈。</p>
+          </div>
+          <div class="loc">上海 · 见山书店</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于中国成熟毛茸茸国语，你可能想知道</h2>
+        <p class="lead">点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中国成熟毛茸茸国语具体指什么？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>它是本站长期使用的编辑概念，指的是以中文写作、面向成年读者、语气克制而完整的毛茸茸文化内容。它既包含术语翻译，也包含生活记录与创作者访谈，强调可读性与可持续交流。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿对字数有硬性要求吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>建议 1500 字以上。我们更看重结构是否完整、细节是否真实。字数只是帮助我们判断一个故事是否被充分展开，并非唯一标准。首次投稿可先提交 300 字提纲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下活动如何报名？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>活动前两周会在页面上方开放报名入口，并同步发送给已订阅的读者。所有线下活动均需年满 18 周岁，现场不设商业推广位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以使用自己的作品配图吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>可以，需确保你拥有图片版权并授权本站使用。编辑部也会为部分稿件提供配图建议，但不会改变你原文的表达方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">稿件版权归谁所有？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>版权仍归作者所有，本站获得首发与长期展示授权。若要转载至其他平台，我们会提前征得作者同意并注明来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>中国成熟毛茸茸国语</h4>
+        <p>一个以中文写作为核心的毛茸茸文化社区，记录成熟、真实、可讨论的爱好表达。我们相信文字能让小众被理解。</p>
+        <div class="share-row">
+          <button class="share-btn" id="copyLink">复制链接</button>
+          <button class="share-btn" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#stories">原创内容</a></li>
+          <li><a href="#voices">创作者说</a></li>
+          <li><a href="#events">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">投稿须知</a></li>
+          <li><a href="#events">线下活动</a></li>
+          <li><a href="#voices">订阅通讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@rongmaoshe.cn</li>
+          <li>编辑回信：周三、周五</li>
+          <li>办公时间：10:00 - 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-row">
+      <span>© 2026 中国成熟毛茸茸国语 · 保留所有权利</span>
+      <span>本站内容为原创，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-overlay" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">加入中国成熟毛茸茸国语社区</h3>
+    <p>填写邮箱即可每周收到一篇精选国语长文与活动通知。</p>
+    <ul>
+      <li>每周一发送，不打扰</li>
+      <li>可随时一键退订</li>
+      <li>优先获得线下活动报名提醒</li>
+    </ul>
+    <button class="btn btn-primary" id="joinConfirm">确认订阅</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>本期开放 20 个投稿名额，主题围绕“柔软生活中的真实细节”。</p>
+    <ul>
+      <li>建议 1500 字以上，附 300 字提纲更好</li>
+      <li>请注明城市与可公开的署名方式</li>
+      <li>初审反馈通常在 11 个工作日内发送</li>
+    </ul>
+    <button class="btn btn-primary" id="submitConfirm">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中国成熟毛茸茸国语",
+  "url": "https://www.rongmaoshe.cn/",
+  "description": "面向成年读者的中文毛茸茸文化原创内容社区，专注长篇写作、创作者访谈与线下交流活动。",
+  "foundingDate": "2019-05-18",
+  "email": "hello@rongmaoshe.cn",
+  "sameAs": [
+    "https://www.rongmaoshe.cn/about"
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('storySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + (card.textContent || '').toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      toast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，稍后可回来阅读' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var submitModal = document.getElementById('submitModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', function(){ openModal(joinModal); });
+  document.getElementById('joinConfirm').addEventListener('click', function(){
+    closeModal(joinModal); toast('订阅成功，感谢你的信任');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    closeModal(submitModal); toast('已了解投稿流程，期待你的来稿');
+  });
+  [joinModal, submitModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(joinModal); closeModal(submitModal);
+    }
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    }else{
+      toast('已生成分享提示，可复制地址栏链接分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动显现 */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
